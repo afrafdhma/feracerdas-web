@@ -1,5 +1,5 @@
-# kirimcerdas-web
+# feracerdas-web
 
-KirimCerdas web dashboard: HTML/CSS/ES Modules with Leaflet routing map and KPI analytics
+FeraCerdas web dashboard: HTML/CSS/ES Modules with Leaflet routing map and KPI analytics
 
-Part of the KirimCerdas logistics platform.
+Part of the FeraCerdas logistics platform.
